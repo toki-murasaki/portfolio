@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17",
+    "text": "YouTubeに動画が投稿されました。",
+    "link": "https://youtu.be/3ubEkhGX9fI",
+    "source": "auto"
+  },
+  {
     "date": "2026-12-14",
     "text": "YouTubeにショート動画が投稿されました。",
     "link": "https://youtube.com/shorts/05UpqELe6wg",
@@ -591,12 +597,6 @@
     "date": "2026-09-18",
     "text": "YouTubeにショート動画が投稿されました。",
     "link": "https://youtube.com/shorts/unJ2YfKMa04",
-    "source": "auto"
-  },
-  {
-    "date": "2026-09-17",
-    "text": "YouTubeにショート動画が投稿されました。",
-    "link": "https://youtube.com/shorts/m9PkdFZKIAU",
     "source": "auto"
   }
 ]
