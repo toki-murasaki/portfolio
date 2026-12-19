@@ -3197,7 +3197,7 @@ const JP_HOLIDAYS = new Set([
     const container = document.getElementById('event-cards');
     let events;
     try {
-        const res = await fetch('./data/event.json');
+        const res = await fetch('./data/event.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error();
         const raw = await res.json();
         events = Array.isArray(raw) ? raw : [raw];
@@ -3353,7 +3353,7 @@ function pickLatestPublished(items) {
     const list    = document.getElementById('updates-list');
     let items;
     try {
-        const res = await fetch('./data/updates.json');
+        const res = await fetch('./data/updates.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error();
         items = await res.json();
         if (!Array.isArray(items) || items.length === 0) return;
@@ -3405,7 +3405,7 @@ function pickLatestPublished(items) {
 // ── ショップメッセージ ──
 (async function loadShopMessages() {
     try {
-        const res = await fetch('./data/shops.json');
+        const res = await fetch('./data/shops.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error();
         const data = await res.json();
         ['booth', 'melon', 'dlsite', 'fanza'].forEach(key => {
@@ -3436,7 +3436,7 @@ function pickLatestPublished(items) {
         const slot = document.getElementById(`snews-${src.id}`);
         if (!slot) continue;
         try {
-            const res = await fetch(src.json);
+            const res = await fetch(src.json, { cache: 'no-cache' });
             if (!res.ok) throw new Error();
             const json = await res.json();
             // 予約投稿：公開済みの項目のうち最も新しい1件を表示する。
@@ -3491,7 +3491,7 @@ function pickLatestPublished(items) {
     let badge = '';
 
     try {
-        const res = await fetch('data/note.json');
+        const res = await fetch('data/note.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error();
         // 予約投稿：公開済みの項目のうち最も新しい1件を表示する
         const data = pickLatestPublished(await res.json());
