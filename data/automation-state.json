@@ -1,8 +1,33 @@
 {
-  "lastYoutubeVideoId": "3ubEkhGX9fI",
+  "lastYoutubeVideoId": "Uhl2euYgDQY",
   "lastNoteUrl": "https://note.com/toki_murasaki/n/n22299a066189",
-  "pendingYoutube": [],
+  "pendingYoutube": [
+    {
+      "videoId": "Uhl2euYgDQY",
+      "title": "復活しました！いろいろお披露目雑談",
+      "rssLink": "https://www.youtube.com/watch?v=Uhl2euYgDQY",
+      "published": "2026-12-19T07:26:30+00:00",
+      "firstSeen": "2026-12-19T10:46:51.795Z",
+      "unknownCount": 0,
+      "lastStatus": "upcoming",
+      "lastReason": "予約中（ライブタブ） ／視聴ページ: 視聴ページ HTTP 429",
+      "lastChecked": "2026-12-19T10:46:51.795Z"
+    },
+    {
+      "videoId": "8X5KZCiOD1s",
+      "title": "VGGC13サクカ用イラスト描く#3",
+      "rssLink": "https://www.youtube.com/watch?v=8X5KZCiOD1s",
+      "published": "2026-12-19T07:22:09+00:00",
+      "firstSeen": "2026-12-19T10:46:51.795Z",
+      "unknownCount": 1,
+      "lastStatus": "unknown",
+      "lastReason": "視聴ページ: 視聴ページ HTTP 429 ／チャンネル一覧: チャンネル一覧に見当たらない",
+      "lastChecked": "2026-12-19T10:46:51.795Z"
+    }
+  ],
   "seenYoutubeIds": [
+    "Uhl2euYgDQY",
+    "8X5KZCiOD1s",
     "3ubEkhGX9fI",
     "05UpqELe6wg",
     "gV_Bfu-3JOw",
