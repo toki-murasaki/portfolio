@@ -8,10 +8,10 @@
       "rssLink": "https://www.youtube.com/watch?v=8X5KZCiOD1s",
       "published": "2026-12-19T07:22:09+00:00",
       "firstSeen": "2026-12-19T10:46:51.795Z",
-      "unknownCount": 1,
-      "lastStatus": "unknown",
-      "lastReason": "視聴ページ: 視聴ページ HTTP 429 ／チャンネル一覧: チャンネル一覧に見当たらない（取得失敗: streams）",
-      "lastChecked": "2026-12-22T14:59:03.484Z"
+      "unknownCount": 0,
+      "lastStatus": "processing",
+      "lastReason": "配信終了済みだがまだ視聴できない(UNPLAYABLE)",
+      "lastChecked": "2026-12-22T20:51:02.428Z"
     }
   ],
   "seenYoutubeIds": [
