@@ -10,8 +10,8 @@
       "firstSeen": "2026-12-19T10:46:51.795Z",
       "unknownCount": 0,
       "lastStatus": "processing",
-      "lastReason": "配信終了済みだがまだ視聴できない(UNPLAYABLE)",
-      "lastChecked": "2026-12-21T17:54:33.563Z"
+      "lastReason": "メンバー限定の配信（一般公開されていない） ／視聴ページ: 視聴ページ HTTP 429",
+      "lastChecked": "2026-12-22T00:34:01.695Z"
     }
   ],
   "seenYoutubeIds": [
